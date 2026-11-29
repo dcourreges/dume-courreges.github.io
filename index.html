@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[PRÉNOM NOM] — Gameplay Programmer</title>
+<meta name="description" content="Portfolio of [PRÉNOM NOM], gameplay programmer and co-founder of Cignalu Interactive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#F2F0E8;--coal:#252621;--olive:#A3B77A;--forest:#596B37;--warm:#D8D5CB;
+--sans:"Space Grotesk",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--ivory);color:var(--coal);font:400 1.05rem/1.6 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+.mono{font:400 .8rem/1.4 var(--mono);color:var(--forest)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(242,240,232,.92);border-bottom:1px solid var(--warm)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:700;text-decoration:none;letter-spacing:-.03em;font-size:1.15rem}
+.logo i{display:inline-block;width:.5em;height:.5em;background:var(--olive);margin-left:3px}
+nav{display:flex;gap:28px}
+nav a,.side a,.side button{font:500 .85rem var(--mono);text-decoration:none;color:var(--coal);background:none;border:0;cursor:pointer;padding:4px 0}
+nav a{border-bottom:2px solid transparent}
+nav a.on{border-color:var(--olive)}
+.side{display:flex;gap:16px;align-items:center}
+.menu{display:none}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;min-height:calc(100vh - 64px);padding:48px 0}
+h1{font-size:clamp(2.8rem,7vw,5.8rem);line-height:.95;letter-spacing:-.045em;font-weight:700;margin:18px 0 24px}
+h1 span{display:block;margin-left:1.2em}
+.tag{max-width:30ch;font-size:1.25rem;margin-bottom:32px}
+.btn{display:inline-block;background:var(--coal);color:var(--ivory);padding:14px 26px;text-decoration:none;font:500 .9rem var(--mono);border-radius:2px;transition:transform .2s,background .2s}
+.btn:hover{background:var(--forest);transform:translateY(-2px)}
+.scroll{display:block;margin-top:56px}
+.art{width:100%;height:auto;display:block;background:var(--warm)}
+.art .sun{transition:transform .6s ease-out}
+/* sections */
+section{padding:112px 0}
+h2{font-size:clamp(2.2rem,5vw,4rem);letter-spacing:-.04em;line-height:1;margin-bottom:16px}
+.lead{max-width:48ch;margin-bottom:40px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.filters button{font:400 .8rem var(--mono);border:1px solid var(--coal);background:none;padding:6px 14px;cursor:pointer;border-radius:2px}
+.filters button[aria-pressed=true]{background:var(--olive);border-color:var(--olive)}
+.cards{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px;align-items:end}
+.card{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--coal);background:var(--ivory);transition:transform .25s}
+.card:nth-child(2){margin-bottom:40px}
+.card:hover{transform:translateY(-6px)}
+.card .img{aspect-ratio:4/3;background:var(--warm);position:relative;overflow:hidden}
+.card:nth-child(1) .img{aspect-ratio:1/1;background:var(--forest)}
+.card:nth-child(3) .img{background:var(--coal)}
+.card .img svg{position:absolute;inset:0;width:100%;height:100%}
+.card .body{padding:20px;display:grid;gap:6px}
+.card h3{font-size:1.5rem;letter-spacing:-.03em}
+.card .go{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-family:var(--mono);font-size:.8rem}
+.ph{background:var(--olive);padding:1px 6px;color:var(--coal)}
+/* about */
+.about{background:var(--warm)}
+.about .grid{display:grid;grid-template-columns:1fr 1.2fr;gap:64px}
+.blocks{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.blocks div{padding:24px;border-top:3px solid var(--coal);background:var(--ivory);min-height:140px;display:flex;flex-direction:column;justify-content:space-between}
+.blocks div:nth-child(2){border-color:var(--olive);transform:translateY(24px)}
+.blocks div:nth-child(4){border-color:var(--forest);transform:translateY(24px)}
+.blocks b{font-size:1.2rem;letter-spacing:-.02em;line-height:1.2}
+.approach{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.approach span{font:400 .78rem var(--mono);border:1px solid var(--forest);padding:3px 10px;border-radius:99px}
+/* studio */
+.studio{position:relative;overflow:hidden}
+.studio .boar{position:absolute;right:-40px;top:50%;width:560px;max-width:70%;transform:translateY(-50%);opacity:.09;pointer-events:none}
+.studio .inner{position:relative;max-width:640px}
+.studio ul{list-style:none;padding:0;margin:28px 0;display:grid;gap:10px}
+.studio li{padding-left:24px;position:relative}
+.studio li::before{content:"";position:absolute;left:0;top:.6em;width:9px;height:9px;background:var(--olive)}
+/* contact */
+.contact{background:var(--coal);color:var(--ivory);margin:0 24px;border-radius:4px;padding:96px 0;position:relative;overflow:hidden}
+.contact h2{max-width:12ch}
+.contact .btn{background:var(--olive);color:var(--coal)}
+.contact .btn:hover{background:var(--ivory)}
+.links{display:flex;gap:24px;margin-top:28px;font:400 .9rem var(--mono)}
+.contact .sq{position:absolute;right:48px;bottom:48px;display:grid;grid-template-columns:repeat(4,18px);gap:6px}
+.contact .sq i{width:18px;height:18px;background:var(--forest)}
+.contact .sq i:nth-child(3n){background:var(--olive)}
+footer{padding:40px 0;font:400 .8rem var(--mono)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+footer .f{display:flex;gap:20px}
+footer i{display:inline-block;width:8px;height:8px;background:var(--olive);margin-right:8px}
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.rv{opacity:1;transform:none}}
+/* mobile */
+@media (max-width:860px){
+ nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--ivory);flex-direction:column;padding:16px 24px 24px;gap:14px;border-bottom:1px solid var(--warm)}
+ nav.open{display:flex}
+ .menu{display:block;font:500 .85rem var(--mono);background:none;border:1px solid var(--coal);padding:4px 10px;cursor:pointer}
+ .side .ext{display:none}
+ .hero{grid-template-columns:1fr;min-height:0;gap:32px;padding:32px 0 56px}
+ .art{aspect-ratio:4/3;object-fit:cover}
+ .scroll{display:none}
+ section{padding:72px 0}
+ .cards,.about .grid{grid-template-columns:1fr;gap:20px}
+ .card:nth-child(2){margin:0}
+ .card:nth-child(1) .img{aspect-ratio:4/3}
+ .blocks div:nth-child(2),.blocks div:nth-child(4){transform:none}
+ .contact{margin:0 12px;padding:64px 0}.contact .sq{display:none}
+ .studio .boar{opacity:.06}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="[PRÉNOM NOM]">[PRÉNOM NOM]<i></i></a>
+  <nav id="nav" aria-label="Main">
+   <a href="#projects" data-fr="Projets" data-en="Projects">Projects</a>
+   <a href="#about" data-fr="À propos" data-en="About">About</a>
+   <a href="#studio">Studio</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <div class="side">
+   <a class="ext" href="https://github.com/" rel="noopener">GitHub</a>
+   <a class="ext" href="https://www.linkedin.com/" rel="noopener">LinkedIn</a>
+   <button id="lang" aria-label="Changer de langue / Switch language">FR / EN</button>
+   <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+ <div class="hero">
+  <div>
+   <p class="mono">GAMEPLAY PROGRAMMER</p>
+   <h1><span style="margin:0" data-fr="Salut, je suis" data-en="Hi, I'm">Hi, I'm</span><span>[PRÉNOM NOM]</span></h1>
+   <p class="tag" data-fr="Je construis les systèmes qui donnent vie aux jeux." data-en="I build the systems that make games feel alive.">I build the systems that make games feel alive.</p>
+   <a class="btn" href="#projects" data-fr="Voir mes travaux" data-en="Explore my work">Explore my work</a>
+   <span class="scroll mono" aria-hidden="true">↓ scroll</span>
+  </div>
+  <svg class="art" id="art" viewBox="0 0 600 640" role="img" aria-label="Illustration : silhouette parmi des ruines sous une lumière douce">
+   <rect width="600" height="640" fill="#D8D5CB"/>
+   <g stroke="#252621" stroke-width=".6" opacity=".18"><path d="M0 120H600M0 240H600M0 360H600M0 480H600M150 0V640M300 0V640M450 0V640"/></g>
+   <g class="sun" id="sun"><circle cx="400" cy="210" r="110" fill="#A3B77A"/><circle cx="400" cy="210" r="150" fill="none" stroke="#596B37" stroke-width="1"/></g>
+   <path d="M0 470 L120 400 L230 450 L340 380 L470 440 L600 390 V640 H0Z" fill="#596B37" opacity=".55"/>
+   <g fill="#252621"><rect x="60" y="300" width="46" height="260"/><rect x="106" y="360" width="30" height="200"/>
+    <path d="M300 560V330h40v50h50v-50h40v230z"/><rect x="330" y="300" width="14" height="30"/>
+    <path d="M0 560H600V640H0Z"/></g>
+   <path d="M230 560 h-80 l12 -16 h56z" fill="#252621"/>
+   <g fill="#F2F0E8"><rect x="316" y="410" width="14" height="22"/><rect x="396" y="440" width="14" height="22"/></g>
+   <g fill="#252621"><circle cx="212" cy="498" r="8"/><path d="M204 506h16l6 38h-8l-2-14-2 14h-8z"/></g>
+   <g fill="#F2F0E8"><rect x="460" y="90" width="12" height="12"/><rect x="480" y="110" width="8" height="8"/><rect x="440" y="130" width="6" height="6"/></g>
+  </svg>
+ </div>
+</div>
+
+<section id="projects"><div class="wrap">
+ <h2 class="rv" data-fr="Mes projets." data-en="My projects.">My projects.</h2>
+ <p class="lead rv" data-fr="Des jeux et des expériences, portés par la curiosité et la passion." data-en="A collection of games and experiments, driven by curiosity and passion.">A collection of games and experiments, driven by curiosity and passion.</p>
+ <div class="filters rv" role="group" aria-label="Filter">
+  <button aria-pressed="true" data-f="all">All</button>
+  <button aria-pressed="false" data-f="Gameplay Programming">Gameplay Programming</button>
+  <button aria-pressed="false" data-f="Game Mechanics">Game Mechanics</button>
+  <button aria-pressed="false" data-f="Prototyping">Prototyping</button>
+  <button aria-pressed="false" data-f="Custom Engine">Custom Engine</button>
+  <button aria-pressed="false" data-f="Game Design">Game Design</button>
+ </div>
+ <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap grid">
+ <div class="rv">
+  <h2 data-fr="À propos." data-en="About me.">About me.</h2>
+  <p data-fr="Je suis gameplay programmer : j'aime créer des mécaniques engageantes, expérimenter avec les interactions et transformer des idées en expériences mémorables." data-en="I'm a gameplay programmer with a passion for creating engaging mechanics, experimenting with interactions, and turning ideas into memorable experiences.">I'm a gameplay programmer with a passion for creating engaging mechanics, experimenting with interactions, and turning ideas into memorable experiences.</p>
+  <div class="approach"><span>game feel</span><span>mechanics</span><span>interactions</span><span>systems</span><span>prototyping</span><span>experimentation</span></div>
+ </div>
+ <div class="blocks rv">
+  <div><span class="mono">C++ / C#</span><b>Gameplay Programming</b></div>
+  <div><span class="mono">design</span><b>Game Design &amp; Mechanics</b></div>
+  <div><span class="mono">custom engine</span><b>C++ / C# (Custom Engine)</b></div>
+  <div><span class="mono">loop</span><b>Prototyping &amp; Iteration</b></div>
+ </div>
+</div></section>
+
+<section class="studio" id="studio">
+ <svg class="boar" viewBox="0 0 400 240" aria-hidden="true"><path fill="#252621" d="M20 150 L70 90 L150 70 L220 40 L260 70 L330 60 L380 110 L350 130 L370 170 L330 180 L310 220 L270 220 L260 180 L130 180 L120 220 L80 220 L70 180 L20 190Z M330 100 l30 20 l-10 8z"/></svg>
+ <div class="wrap"><div class="inner rv">
+  <p class="mono">Cignalu = « sanglier »</p>
+  <h2>Cignalu Interactive.</h2>
+  <p data-fr="Co-fondateur de Cignalu Interactive, un studio indépendant qui crée des expériences de jeu marquantes." data-en="Co-founder of Cignalu Interactive, an independent studio focused on creating meaningful and memorable gaming experiences.">Co-founder of Cignalu Interactive, an independent studio focused on creating meaningful and memorable gaming experiences.</p>
+  <ul>
+   <li><b>Role.</b> <span class="ph">placeholder</span> Co-founder, gameplay.</li>
+   <li><b>Vision.</b> <span class="ph">placeholder</span> À rédiger.</li>
+   <li><b>Team &amp; custom engine.</b> <span class="ph">placeholder</span> Moteur développé avec mon associé.</li>
+  </ul>
+  <a class="btn" href="#" data-fr="Site du studio (bientôt)" data-en="Studio website (soon)">Studio website (soon)</a>
+ </div></div>
+</section>
+
+<section class="contact" id="contact"><div class="wrap rv">
+ <h2 data-fr="Construisons quelque chose de grand." data-en="Let's build something great.">Let's build something great.</h2>
+ <p style="max-width:40ch;margin-bottom:28px" data-fr="Une collaboration en vue ? Écris-moi !" data-en="Interested in collaborating? Feel free to reach out!">Interested in collaborating? Feel free to reach out!</p>
+ <a class="btn" href="mailto:votre@email.com" data-fr="Envoyer un e-mail" data-en="Send an email">Send an email</a>
+ <div class="links"><a href="mailto:votre@email.com">votre@email.com</a><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a><a href="https://github.com/" rel="noopener">GitHub</a></div>
+ <div class="sq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <span><i></i>[PRÉNOM NOM] © <span id="yr"></span></span>
+ <span class="f"><a href="https://github.com/" rel="noopener">GitHub</a><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a><a href="mailto:votre@email.com">Email</a></span>
+</div></footer>
+
+<script>
+/* PROJECTS DATA — remplace ces placeholders par tes vrais projets */
+const projects=[
+ {name:"Project Alpha",cat:"Gameplay Programming",desc:"Placeholder — mécanique principale à décrire.",url:"#"},
+ {name:"Project Beta",cat:"Prototyping",desc:"Placeholder — prototype à décrire.",url:"#"},
+ {name:"Project Gamma",cat:"Custom Engine",desc:"Placeholder — système moteur à décrire.",url:"#"}
+];
+const cards=document.getElementById('cards');
+const shapes=['<circle cx="50" cy="50" r="28" fill="#A3B77A"/>','<rect x="25" y="25" width="50" height="50" fill="#596B37"/>','<path d="M20 80L50 20L80 80Z" fill="#A3B77A"/>'];
+function render(f){
+ cards.innerHTML=projects.filter(p=>f==='all'||p.cat===f).map((p,i)=>`
+ <a class="card" href="${p.url}"><div class="img"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${shapes[i%3]}</svg></div>
+ <div class="body"><span class="mono">${p.cat}</span><h3>${p.name}</h3><p>${p.desc}</p>
+ <div class="go"><span class="ph">placeholder</span><span aria-hidden="true">→</span></div></div></a>`).join('')||'<p class="mono">Aucun projet dans cette catégorie pour le moment.</p>';
+}
+render('all');
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ render(b.dataset.f)});
+/* langue */
+let lang='en';
+document.getElementById('lang').onclick=()=>{lang=lang==='en'?'fr':'en';document.documentElement.lang=lang;
+ document.querySelectorAll('[data-fr]').forEach(e=>e.textContent=e.dataset[lang])};
+/* menu mobile */
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
+nav.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')};
+/* section active + apparition */
+const links=[...nav.querySelectorAll('a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section').forEach(s=>so.observe(s));
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>ro.observe(e));
+/* hero : le soleil suit légèrement la souris */
+const art=document.getElementById('art'),sun=document.getElementById('sun');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)art.addEventListener('mousemove',e=>{
+ const r=art.getBoundingClientRect();sun.style.transform=`translate(${(e.clientX-r.left)/r.width*24-12}px,${(e.clientY-r.top)/r.height*16-8}px)`});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
