@@ -1,6 +1,7 @@
 /* Textes FR / EN / CO — généré, modifie surtout via la source ou directement ici */
 const I18N={
  "fr": {
+  "fn": "Dominique",
   "nav_home": "Accueil",
   "nav_projects": "Projets",
   "nav_about": "À propos",
@@ -72,6 +73,7 @@ const I18N={
   "ct_b": "Envoyer un e-mail"
  },
  "en": {
+  "fn": "Dominique",
   "nav_home": "Home",
   "nav_projects": "Projects",
   "nav_about": "About",
@@ -143,6 +145,7 @@ const I18N={
   "ct_b": "Send an email"
  },
  "co": {
+  "fn": "Dumenicu",
   "nav_home": "Accolta",
   "nav_projects": "Prughjetti",
   "nav_about": "À prupositu",
