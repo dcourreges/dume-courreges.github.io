@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720"><rect width="600" height="720" fill="#3A3B50"/>
+<circle cx="390" cy="250" r="130" fill="#E0A57A"/><circle cx="390" cy="250" r="172" fill="none" stroke="#EADBCF" stroke-opacity=".35"/>
+<path d="M0 520L130 440L260 500L400 420L520 490L600 450V720H0Z" fill="#5E6075"/>
+<g fill="#25222E"><rect x="50" y="330" width="60" height="300"/><rect x="110" y="400" width="36" height="230"/><path d="M330 630V380h46v60h58v-60h46v250z"/><rect y="630" width="600" height="90"/></g>
+<g fill="#EADBCF"><rect x="350" y="470" width="16" height="26"/><rect x="452" y="510" width="16" height="26"/><rect x="470" y="110" width="12" height="12"/><rect x="494" y="134" width="8" height="8"/><rect x="448" y="140" width="6" height="6"/></g>
+<g fill="#25222E"><circle cx="240" cy="580" r="10"/><path d="M230 590h20l8 40h-10l-3-16-3 16h-10z"/></g></svg>
