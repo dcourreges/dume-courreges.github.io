@@ -25,7 +25,7 @@ I18N.en={
  "st_h": "Co-founder of Cignalu Interactive.",
  "st_p": "An independent studio building games on a custom engine. I handle gameplay; my partner handles the engine.",
  "st_cta": "Meet the studio",
- "f_all": "All",
+ "f_all": "All project",
  "f_gameplay": "Gameplay",
  "f_programming": "Programming",
  "f_proto": "Prototyping",

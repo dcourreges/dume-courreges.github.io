@@ -25,7 +25,7 @@ I18N.fr={
  "st_h": "Cofondateur de Cignalu Interactive.",
  "st_p": "Un studio indépendant qui développe ses jeux sur un moteur custom. Je m'occupe du gameplay, mon associé du moteur.",
  "st_cta": "Rencontrer le studio",
- "f_all": "Tous",
+ "f_all": "Tous mes projets",
  "f_gameplay": "Gameplay",
  "f_programming": "Programmation",
  "f_proto": "Prototypage",
