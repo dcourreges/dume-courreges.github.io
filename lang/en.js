@@ -74,5 +74,6 @@ I18N.en={
  "ab_a1": "I program gameplay: mechanics, interactions, systems and game feel. I prototype fast to see what really works in play.",
  "ab_q2": "At the studio",
  "ab_a2": "Co-founder of Cignalu Interactive: I handle gameplay, my partner handles the engine.",
- "ab_q3": "What drives me"
+ "ab_q3": "What drives me",
+ "simulazione_di_una": "Simulation of a table tennis game"
 };

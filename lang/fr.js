@@ -34,7 +34,7 @@ I18N.fr={
  "role_l": "Rôle",
  "status_l": "État",
  "cat_l": "Catégorie",
- "s_dev": "En développement",
+ "s_dev": "Achevé",
  "s_proto": "Prototype",
  "tbw": "À rédiger.",
  "d1": "Contexte",
@@ -74,5 +74,6 @@ I18N.fr={
  "ab_a1": "Je programme le gameplay : mécaniques, interactions, systèmes et game feel. Je prototype vite pour voir ce qui fonctionne vraiment en jeu.",
  "ab_q2": "Au studio",
  "ab_a2": "Cofondateur de Cignalu Interactive : je m'occupe du gameplay, mon associé du moteur.",
- "ab_q3": "Ce qui me motive"
+ "ab_q3": "Ce qui me motive",
+ "simulazione_di_una": "Simulation d'un jeu de tennis de table"
 };

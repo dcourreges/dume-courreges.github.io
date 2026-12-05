@@ -25,7 +25,7 @@ I18N.co={
  "st_h": "Cofundatore di Cignalu Interactive",
  "st_p": "Un studio indipendente chì sviluppa i so ghjochi nantu à un mutore persunalizatu. Mi occupu di u gameplay, u mo assuciatu di u mutore.",
  "st_cta": "Scuntrà u studio",
- "f_all": "Tuttu",
+ "f_all": "Tutti prugetti",
  "f_gameplay": "Gameplay",
  "f_programming": "Prugrammazione",
  "f_proto": "Prututipi",
@@ -74,5 +74,6 @@ I18N.co={
  "ab_a1": "Prugramu u gameplay : meccaniche, interazzioni, sistemi è game feel. Fecciu prututipi prestu per vede ciò chì funziona veramente in ghjocu.",
  "ab_q2": "À u studio",
  "ab_a2": "Cofundatore di Cignalu Interactive : mi occupu di u gameplay, u mo assuciatu di u mutore.",
- "ab_q3": "Ciò chì mi spinghje"
+ "ab_q3": "Ciò chì mi spinghje",
+ "simulazione_di_una": "Simulazione di una partita di tennis di tavula"
 };
