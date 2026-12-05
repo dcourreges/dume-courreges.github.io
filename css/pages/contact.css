@@ -1,4 +1,4 @@
-.ct h1{margin:18px 0 22px}.ct>p{max-width:42ch;margin-bottom:36px}
-.label{display:inline-block;border:3px dashed var(--ink);padding:22px 28px;transform:rotate(-1.2deg);background:var(--tan);margin-bottom:36px;max-width:100%}
-.label span{display:block}.label a{font:500 clamp(1.1rem,3.6vw,2.2rem) var(--mono);word-break:break-all;text-decoration:none}.label a:hover{text-decoration:underline}
+.ct h1{margin:16px 0 24px}.ct>p{max-width:44ch;margin-bottom:40px}
+.label{display:block;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:32px;max-width:100%}.label span{display:block}
+.label a{font:500 clamp(1.25rem,3.6vw,2.25rem) var(--mono);word-break:break-all;text-decoration:none}.label a:hover{text-decoration:underline}
 .links{margin-top:56px}
