@@ -36,7 +36,7 @@ I18N.fr={
  "cat_l": "Catégorie",
  "s_dev": "Achevé",
  "s_proto": "Prototype",
- "tbw": "À rédiger.",
+ "tbw": "A rédiger",
  "d1": "Contexte",
  "d2": "Concept du jeu",
  "d3": "Objectifs",
@@ -75,5 +75,13 @@ I18N.fr={
  "ab_q2": "Au studio",
  "ab_a2": "Cofondateur de Cignalu Interactive : je m'occupe du gameplay, mon associé du moteur.",
  "ab_q3": "Ce qui me motive",
- "simulazione_di_una": "Simulation d'un jeu de tennis de table"
+ "simulazione_di_una": "Simulation d'un jeu de tennis de table",
+ "n": "Nos réseaux",
+ "nav_reseau": "Nos réseaux",
+ "a_rediger": "IA autonome jouant au rugby avec une state machine.",
+ "a_rediger_2": "Création et développement d'une state machine.",
+ "d": "Développer",
+ "a_rediger_3": "Présentation du premier moteur 2D de notre studio Cignalu Interactive",
+ "envoyer_un_e_mail": "Envoyer un e-mail",
+ "cv_button": "Télécharger mon CV"
 };

@@ -3,7 +3,7 @@ window.I18N=window.I18N||{};
 I18N.co={
  "fn": "Dumenicu",
  "nav_home": "Accolta",
- "nav_projects": "Prughjetti",
+ "nav_projects": "Prugettu",
  "nav_about": "À prupositu",
  "nav_studio": "Studio",
  "nav_contact": "Cuntattu",
@@ -75,5 +75,9 @@ I18N.co={
  "ab_q2": "À u studio",
  "ab_a2": "Cofundatore di Cignalu Interactive : mi occupu di u gameplay, u mo assuciatu di u mutore.",
  "ab_q3": "Ciò chì mi spinghje",
- "simulazione_di_una": "Simulazione di una partita di tennis di tavula"
+ "simulazione_di_una": "Simulazione di una partita di tennis di tavula",
+ "nav_reseau": "Nostre rete",
+ "a_rediger": "IA autonoma chì ghjoca à rugby aduprendu una macchina à stati.",
+ "d": "Prugrammatore",
+ "cv_button": "Scaricà mo CV"
 };

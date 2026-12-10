@@ -3,7 +3,7 @@ window.I18N=window.I18N||{};
 I18N.en={
  "fn": "Dominique",
  "nav_home": "Home",
- "nav_projects": "Projects",
+ "nav_projects": "Project",
  "nav_about": "About",
  "nav_studio": "Studio",
  "nav_contact": "Contact",
@@ -75,5 +75,9 @@ I18N.en={
  "ab_q2": "At the studio",
  "ab_a2": "Co-founder of Cignalu Interactive: I handle gameplay, my partner handles the engine.",
  "ab_q3": "What drives me",
- "simulazione_di_una": "Simulation of a table tennis game"
+ "simulazione_di_una": "Simulation of a table tennis game",
+ "nav_reseau": "Our network",
+ "a_rediger": "\nAutonomous AI playing rugby using a state machine.",
+ "d": "Developper",
+ "cv_button": "Download my CV"
 };
